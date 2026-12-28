@@ -237,8 +237,47 @@ content:
                 type: text
                 required: true
 
+      - name: interface
+        label: "06 实际界面"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "栏目标签"
+            type: string
+            required: true
+          - name: title
+            label: "标题"
+            type: string
+            required: true
+          - name: lead
+            label: "导语"
+            type: text
+            required: true
+          - name: shots
+            label: "两张界面截图的说明（图片固定，改说明即可）"
+            type: object
+            list:
+              min: 2
+              max: 2
+              collapsible: true
+              summary: "{index}. {label}"
+            required: true
+            fields:
+              - name: label
+                label: "界面标签"
+                type: string
+                required: true
+              - name: caption
+                label: "界面说明"
+                type: text
+                required: true
+          - name: note
+            label: "底部注"
+            type: text
+            required: true
+
       - name: boundary
-        label: "06 适用边界"
+        label: "07 适用边界"
         type: object
         fields:
           - name: eyebrow
@@ -307,7 +346,7 @@ content:
             required: true
 
       - name: pricing
-        label: "07 三档报价"
+        label: "08 三档报价"
         type: object
         fields:
           - name: eyebrow
@@ -400,7 +439,7 @@ content:
             required: true
 
       - name: closing
-        label: "08 结尾"
+        label: "09 结尾"
         type: object
         fields:
           - name: eyebrow

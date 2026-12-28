@@ -275,6 +275,17 @@ body[data-theme="light"] .rl-full:hover{color:#fff}
 .control h3{font-family:var(--serif);font-weight:700;font-size:39px;line-height:1.25;letter-spacing:.02em;color:#fff}
 .control p{margin-top:7px;font-size:25px;line-height:1.58;color:var(--fg2);letter-spacing:.005em}
 
+/* Actual interface */
+.ui-grid{display:grid;grid-template-columns:1.31fr 1fr;column-gap:28px;align-items:start;width:100%;margin-top:28px}
+.ui-shot{display:flex;flex-direction:column;gap:11px;min-width:0}
+.ui-frame{overflow:hidden;border:1px solid rgba(71,18,90,.16);border-radius:3px;background:#fff;box-shadow:0 22px 48px rgba(54,13,70,.12)}
+.ui-frame img{display:block;width:100%;height:auto}
+.ui-cap{display:flex;align-items:baseline;gap:15px;min-width:0}
+.ui-cap .no{flex:none;font-family:var(--num);font-size:29px;line-height:1;letter-spacing:.03em;color:var(--p500)}
+.ui-cap b{flex:none;font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.3;letter-spacing:.02em;color:var(--p700);white-space:nowrap}
+.ui-cap span{font-size:23px;line-height:1.45;letter-spacing:.01em;color:var(--fg2)}
+.ui-note{width:100%;margin-top:16px;padding-top:12px;border-top:1px solid var(--hair);font-size:22px;line-height:1.5;letter-spacing:.02em;color:var(--fg3)}
+
 /* S6 boundary */
 .boundary-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:72px;width:100%;margin-top:32px}
 .bcol h3{
@@ -574,7 +585,27 @@ body[data-theme="light"] .rl-full:hover{color:#fff}
     </div>
   </section>
 
-  <!-- 06 边界 -->
+  <!-- 实际界面 -->
+  <section class="scene light ui-scene" id="s-ui" data-theme="light" data-label="实际界面">
+    <div class="eyebrow rv">实际界面</div>
+    <h2 class="title"><span class="split" data-split>不是示意图，是实际界面</span></h2>
+    <p class="lead rv">以下截屏来自系统实际办案界面，已隐去案件名称、编号、金额等身份信息。</p>
+
+    <div class="ui-grid">
+      <div class="ui-shot rv">
+        <div class="ui-frame"><img src="media/ui-weekly-report.png" alt="系统周报 / 月报生成界面" draggable="false"></div>
+        <div class="ui-cap"><span class="no">01</span><b>周报 / 月报</b><span>按管理人工作口径起草周报、月报或脚本骨架，保留待核提示。</span></div>
+      </div>
+      <div class="ui-shot rv">
+        <div class="ui-frame"><img src="media/ui-checkup.png" alt="系统案件体检清单界面" draggable="false"></div>
+        <div class="ui-cap"><span class="no">02</span><b>案件体检</b><span>59 项清单逐项展开，看已办、在办与缺项。</span></div>
+      </div>
+    </div>
+
+    <p class="ui-note rv">界面截屏取自系统实际使用画面，仅展示功能，不展示真实案件名称、编号或金额。</p>
+  </section>
+
+  <!-- 08 边界 -->
   <section class="scene light boundary-scene" id="s6" data-theme="light" data-label="适用边界">
     <div class="eyebrow rv">适用边界</div>
     <h2 class="title"><span class="split" data-split>该停的时候，会停住</span></h2>
@@ -723,7 +754,8 @@ body[data-theme="light"] .rl-full:hover{color:#fff}
   function hydrate(c){
     if(!c || typeof c !== 'object') return false;
     var cover = c.cover || {}, overview = c.overview || {}, arch = c.architecture || {};
-    var roles = c.roles || {}, trust = c.trust || {}, boundary = c.boundary || {};
+    var roles = c.roles || {}, trust = c.trust || {};
+    var ui = c.interface || {}, boundary = c.boundary || {};
     var pricing = c.pricing || {}, closing = c.closing || {}, contact = c.contact || {};
     var stages = asArray(overview.stages);
 
@@ -785,6 +817,18 @@ body[data-theme="light"] .rl-full:hover{color:#fff}
     setHTML($('#s5 .controls'), asArray(trust.controls).map(function(item, i){
       return '<div class="control rv"><div class="control-no">' + pad2(i + 1) + '</div><div><h3>' + esc(item.title) + '</h3><p>' + esc(item.detail) + '</p></div></div>';
     }).join(''));
+
+    /* actual interface screenshots */
+    setText($('#s-ui .eyebrow'), ui.eyebrow);
+    setText($('#s-ui .title .split'), ui.title);
+    setText($('#s-ui .lead'), ui.lead);
+    var uiShots = asArray(ui.shots);
+    $$('#s-ui .ui-shot').forEach(function(shot, i){
+      var s = uiShots[i] || {};
+      setText(shot.querySelector('.ui-cap b'), s.label);
+      setText(shot.querySelector('.ui-cap span:last-child'), s.caption);
+    });
+    setText($('#s-ui .ui-note'), ui.note);
 
     /* boundary */
     setText($('#s6 .eyebrow'), boundary.eyebrow);
@@ -958,6 +1002,8 @@ body[data-theme="light"] .rl-full:hover{color:#fff}
       ev.preventDefault(); go(scenes.length);
     } else if(/^[1-9]$/.test(k)){
       if(Number(k) <= scenes.length){ ev.preventDefault(); go(Number(k)); }
+    } else if(k === '0'){
+      if(scenes.length >= 10){ ev.preventDefault(); go(10); }
     } else if(k === 'f' || k === 'F'){
       ev.preventDefault(); toggleFullscreen();
     }
