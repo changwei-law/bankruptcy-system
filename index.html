@@ -1,0 +1,1016 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>破产管理系统 · 产品介绍与报价</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="description" content="破产管理系统产品介绍与报价，常威律师团队。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2347125a'/%3E%3Cpath d='M16 18h32v6H16zM16 29h32v6H16zM16 40h21v6H16z' fill='%23ece1f2'/%3E%3C/svg%3E">
+<style>
+:root{
+  --p950:#23072c; --p900:#2c0a38; --p800:#3a0e49; --p700:#47125a; --p600:#5b1a6b;
+  --p500:#7a2e8e; --p400:#9a56ad; --p300:#b78fc7; --p200:#d9c2e5; --p100:#ece1f2; --p50:#f8f4fb;
+  --ink:#1d1326; --red:#b34a38; --white:#fff;
+  --serif:"Songti SC","STSongti-SC-Black","Noto Serif CJK SC","Source Han Serif SC",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --num:"Didot","Bodoni 72","Bodoni MT","Georgia",serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --ease2:cubic-bezier(.65,0,.35,1);
+  --spring:cubic-bezier(.34,1.4,.64,1);
+  --lx:73%; --ly:34%;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--p900)}
+body{
+  font-family:var(--sans);color:var(--ink);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  user-select:none;-webkit-user-select:none;
+}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+i,em{font-style:normal}
+a{color:inherit}
+
+/* backdrop */
+.bg{position:fixed;inset:0;pointer-events:none;transition:opacity 1.05s var(--ease2)}
+.bg-light{background:radial-gradient(1500px 1000px at 84% 12%,#fff 0%,var(--p50) 60%,#ede2f4 100%)}
+.bg-plum{
+  background:radial-gradient(1400px 1050px at var(--lx) var(--ly),#8b3aa3 0%,#641f7a 35%,#45115a 65%,#2e0b3d 100%);
+  opacity:0;
+}
+body[data-theme="plum"] .bg-plum{opacity:1}
+#grain{
+  position:fixed;inset:0;pointer-events:none;opacity:.055;mix-blend-mode:soft-light;z-index:3;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* stage */
+#viewport{position:fixed;inset:0;overflow:hidden}
+#stage{
+  position:absolute;left:50%;top:50%;width:1920px;height:1080px;
+  transform:translate(-50%,-50%) scale(var(--s,1));transform-origin:50% 50%;
+}
+.scene{
+  position:absolute;inset:0;padding:66px 110px 118px;
+  display:flex;flex-direction:column;align-items:flex-start;
+  opacity:0;visibility:hidden;pointer-events:none;color:var(--fg);
+  transition:opacity .36s var(--ease2),visibility 0s .36s;
+}
+.scene.active{
+  opacity:1;visibility:visible;pointer-events:auto;
+  transition:opacity .68s var(--ease2) .12s,visibility 0s;
+}
+.scene.light{
+  --fg:var(--ink);--fg2:rgba(29,19,38,.73);--fg3:rgba(29,19,38,.64);
+  --hair:rgba(71,18,90,.18);--acc:var(--p600);--title:var(--p700);
+}
+.scene.plum{
+  --fg:#fff;--fg2:rgba(255,255,255,.82);--fg3:rgba(255,255,255,.68);
+  --hair:rgba(255,255,255,.25);--acc:var(--p100);--title:#fff;
+}
+
+/* reveal language */
+.rv{opacity:0;transform:translate3d(0,25px,0);transition:opacity .8s var(--ease),transform .95s var(--ease)}
+.scene.active .rv{opacity:1;transform:none;transition-delay:calc(160ms + var(--i,0) * 68ms)}
+.scene:not(.active) .rv{transition-duration:.22s;transition-delay:0s}
+
+.split{display:inline-block;overflow:hidden;vertical-align:bottom;padding:.08em 0;margin:-.08em 0}
+.split .ch{display:inline-block;transform:translateY(115%);transition:transform 1.1s var(--ease);transition-delay:calc(190ms + var(--c,0) * 42ms + var(--d,0ms))}
+.scene.active .split .ch{transform:none}
+.scene:not(.active) .split .ch{transition-duration:.22s;transition-delay:0s}
+
+/* shared headings */
+.eyebrow{
+  display:flex;align-items:center;gap:18px;
+  font-size:24px;line-height:1.2;letter-spacing:.26em;color:var(--acc);font-weight:500;
+}
+.eyebrow::before{content:"";width:44px;height:2px;background:currentColor;flex:none}
+.title{
+  margin-top:16px;font-family:var(--serif);font-weight:900;
+  font-size:78px;line-height:1.18;letter-spacing:.015em;color:var(--title);
+}
+.lead{margin-top:19px;font-size:30px;line-height:1.62;letter-spacing:.012em;color:var(--fg2);max-width:1510px}
+
+/* rail */
+#rail{
+  position:absolute;left:96px;right:96px;bottom:28px;height:54px;z-index:60;
+  display:flex;align-items:center;gap:28px;padding:0 18px 0 26px;
+  border-radius:999px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  transition:color 1s var(--ease2),background 1s var(--ease2),border-color 1s var(--ease2);
+}
+body[data-theme="plum"] #rail{--rf:#fff;--rline:rgba(255,255,255,.3);--rdot:#fff;--rbg:rgba(44,10,56,.5);--rbdr:rgba(255,255,255,.12)}
+body[data-theme="light"] #rail{--rf:var(--ink);--rline:rgba(71,18,90,.22);--rdot:var(--p600);--rbg:rgba(255,255,255,.84);--rbdr:rgba(71,18,90,.08)}
+#rail{color:var(--rf);background:var(--rbg);border:1px solid var(--rbdr)}
+.rl-brand{font-family:var(--serif);font-weight:700;font-size:20px;letter-spacing:.1em;flex:none;opacity:.82;white-space:nowrap}
+.rl-track{position:relative;flex:1;height:54px;min-width:100px}
+.rl-line,.rl-fill{position:absolute;top:27px;left:0;height:1px}
+.rl-line{right:0;background:var(--rline)}
+.rl-fill{width:0;height:3px;top:26px;border-radius:3px;background:var(--rdot);transition:width .9s var(--ease)}
+.rl-node{
+  position:absolute;top:50%;width:28px;height:54px;transform:translate(-50%,-50%);
+  display:grid;place-items:center;z-index:2;outline:none;
+}
+.rl-node::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--rf);opacity:.32;transition:transform .45s var(--spring),opacity .45s var(--spring),background .45s var(--spring)}
+.rl-node.past::before{background:var(--rdot);opacity:1}
+.rl-node.act::before{background:var(--rdot);opacity:1;transform:scale(1.9)}
+.rl-node:hover::before,.rl-node:focus-visible::before{opacity:1;transform:scale(2)}
+.rl-node em{
+  position:absolute;bottom:49px;left:50%;transform:translate(-50%,6px);white-space:nowrap;
+  font-family:var(--sans);font-size:19px;letter-spacing:.08em;line-height:1;padding:10px 18px;border-radius:999px;
+  background:var(--p800);color:#fff;opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;
+  box-shadow:0 12px 30px rgba(30,4,42,.22);
+}
+.rl-node:hover em,.rl-node:focus-visible em{opacity:1;transform:translate(-50%,0)}
+.rl-right{display:flex;align-items:center;gap:12px;flex:none}
+.rl-count{font-family:var(--num);font-size:22px;letter-spacing:.08em;min-width:96px;text-align:right;font-variant-numeric:lining-nums tabular-nums}
+.rl-btn{
+  width:36px;height:36px;border-radius:50%;border:1.2px solid currentColor;display:grid;place-items:center;
+  font-size:27px;line-height:1;opacity:.76;transition:opacity .2s,background .2s,color .2s,transform .15s;
+}
+.rl-btn:hover{opacity:1;background:var(--rf);color:var(--p900)}
+.rl-btn:active{transform:scale(.94)}
+body[data-theme="plum"] .rl-btn:hover{color:var(--p900)}
+body[data-theme="light"] .rl-btn:hover{color:#fff}
+.rl-btn:focus-visible,.rl-full:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.rl-full{
+  margin-left:4px;font-size:16px;letter-spacing:.12em;padding:8px 14px;border-radius:999px;
+  border:1px solid currentColor;opacity:.72;transition:opacity .2s,background .2s,color .2s;
+}
+.rl-full:hover{opacity:1;background:var(--rf);color:var(--p900)}
+body[data-theme="light"] .rl-full:hover{color:#fff}
+.rl-nav{display:flex;gap:12px;align-items:center}
+
+/* S1 cover */
+#s1{padding-top:66px}
+.topbar{display:flex;align-items:baseline;gap:23px;font-size:23px;letter-spacing:.17em;color:var(--fg2);line-height:1.3}
+.topbar b{font-family:var(--serif);font-weight:700;font-size:34px;letter-spacing:.06em;color:#fff}
+.topbar em{font-family:var(--num);letter-spacing:.22em;font-size:23px;color:var(--fg2);margin-left:2px}
+.cv-title{
+  position:relative;z-index:2;margin-top:122px;font-family:var(--serif);font-weight:900;
+  font-size:162px;line-height:1.12;letter-spacing:.014em;color:#fff;
+}
+.cv-sub{
+  position:relative;z-index:2;margin-top:18px;font-family:var(--serif);font-weight:700;
+  font-size:44px;line-height:1.4;letter-spacing:.04em;color:#fff;white-space:nowrap;
+}
+.facts{position:relative;z-index:2;display:flex;gap:14px;flex-wrap:wrap;margin-top:25px}
+.facts li{
+  padding:10px 25px 11px;border:1.5px solid rgba(255,255,255,.48);border-radius:999px;
+  font-size:24px;line-height:1.4;letter-spacing:.06em;color:#fff;background:rgba(255,255,255,.07);
+}
+.cv-quote{
+  position:relative;z-index:2;margin-top:auto;padding-left:28px;border-left:3px solid rgba(255,255,255,.92);
+  font-family:var(--serif);font-weight:700;font-size:34px;line-height:1.62;letter-spacing:.022em;color:var(--fg2);
+}
+.cv-quote b{color:#fff;font-weight:900}
+.cv-foot{position:relative;z-index:2;display:flex;align-items:baseline;gap:20px;margin-top:24px;font-size:25px;letter-spacing:.08em;color:var(--fg2)}
+.cv-foot b{font-family:var(--serif);font-weight:700;color:#fff;letter-spacing:.05em;font-size:28px}
+.docs{position:absolute;z-index:1;top:92px;right:22px;width:750px;height:862px;pointer-events:none}
+.sheet{
+  position:absolute;top:0;left:0;width:282px;height:394px;padding:25px 23px;
+  background:linear-gradient(155deg,#fcf8ff 0%,#eadcf4 100%);
+  border:1px solid rgba(91,26,107,.16);color:var(--p800);
+  box-shadow:0 30px 70px rgba(22,3,33,.37),inset 0 1px 0 rgba(255,255,255,.8);
+  opacity:0;transform:translate(calc(var(--x) + 58px),calc(var(--y) + 64px)) rotate(calc(var(--r) + 9deg)) scale(var(--s,.95));
+  transition:opacity .65s var(--ease),transform 1.05s var(--ease);transition-delay:0s;
+}
+.scene.active .sheet{
+  opacity:1;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(var(--s,.95));
+  transition-delay:calc(300ms + var(--d,0) * 115ms);
+}
+.sheet-inner{height:100%;display:flex;flex-direction:column;position:relative;animation:sheetFloat 8s ease-in-out infinite alternate;animation-delay:calc(var(--d,0) * -.9s)}
+@keyframes sheetFloat{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+.sh-top{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;letter-spacing:.13em;color:rgba(71,18,90,.58);font-weight:500}
+.sh-top span:last-child{font-family:var(--num);font-size:20px;letter-spacing:.08em}
+.sheet h3{margin-top:15px;font-family:var(--serif);font-weight:900;font-size:30px;line-height:1.28;letter-spacing:.02em}
+.sh-rule{height:1px;background:rgba(71,18,90,.24);margin:15px 0 14px}
+.sh-row{display:flex;align-items:center;justify-content:space-between;font-size:15px;line-height:1.5;color:rgba(71,18,90,.66);margin:6px 0}
+.sh-row b{font-weight:600;color:rgba(71,18,90,.78)}
+.sh-lines{display:flex;flex-direction:column;gap:8px;margin-top:15px}
+.sh-lines i{display:block;height:4px;background:rgba(91,26,107,.15);border-radius:1px}
+.sh-lines i:nth-child(3n){background:rgba(91,26,107,.23)}
+.sh-seal{
+  margin-top:auto;align-self:flex-end;width:68px;height:68px;border:2px solid rgba(91,26,107,.46);border-radius:50%;
+  display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.04em;
+  color:rgba(91,26,107,.56);transform:rotate(-11deg);
+}
+.sheet.db{background:linear-gradient(155deg,#f4e9fa 0%,#e2d0ef 100%)}
+.sheet.db h3{font-size:28px}
+.sheet.db .sh-lines{margin-top:18px;gap:9px}
+
+/* S2 overview */
+.overview .title{font-size:78px}
+.watermark{
+  position:absolute;right:86px;top:42px;font-family:var(--num);font-size:540px;line-height:1;
+  letter-spacing:-.04em;color:rgba(91,26,107,.055);pointer-events:none;z-index:0;
+}
+.stages{width:100%;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:32px;row-gap:30px;margin-top:47px;position:relative;z-index:1}
+.stage-node{position:relative;padding:20px 0 8px;border-top:2px solid rgba(91,26,107,.24);min-height:152px}
+.stage-node::before{content:"";position:absolute;left:0;top:-2px;width:56px;height:3px;background:var(--p600)}
+.stage-node::after{content:"→";position:absolute;right:-27px;top:18px;font-family:var(--sans);font-size:24px;line-height:1;color:var(--p300);font-weight:400}
+.stage-node:nth-child(5)::after,.stage-node:nth-child(10)::after{content:none}
+.stage-no{display:block;font-family:var(--num);font-size:32px;line-height:1;letter-spacing:.04em;color:var(--p500);font-variant-numeric:lining-nums}
+.stage-node h3{margin-top:17px;font-family:var(--serif);font-weight:700;font-size:35px;line-height:1.26;letter-spacing:.02em;color:var(--ink);white-space:nowrap}
+.verdict{
+  display:flex;align-items:center;gap:26px;width:100%;margin-top:42px;padding:23px 32px 24px;
+  background:rgba(255,255,255,.68);border-left:4px solid var(--p500);
+}
+.verdict span{flex:none;font-family:var(--num);font-size:25px;letter-spacing:.04em;color:var(--p500);white-space:nowrap}
+.verdict p{font-family:var(--serif);font-weight:700;font-size:37px;line-height:1.45;letter-spacing:.02em;color:var(--p700)}
+
+/* S3 architecture */
+.arch-grid{display:grid;grid-template-columns:985px minmax(0,1fr);column-gap:73px;align-items:start;width:100%;margin-top:31px}
+.arch-stack{display:flex;flex-direction:column;gap:11px}
+.layer{
+  display:grid;grid-template-columns:68px 230px minmax(0,1fr);column-gap:14px;align-items:center;
+  padding:16px 25px 17px 24px;min-height:91px;background:rgba(255,255,255,.075);border-left:2px solid rgba(236,225,242,.55);
+}
+.layer .no{font-family:var(--num);font-size:28px;line-height:1;color:var(--p200);letter-spacing:.04em}
+.layer h3{font-family:var(--serif);font-weight:700;font-size:34px;line-height:1.25;letter-spacing:.02em;color:#fff;white-space:nowrap}
+.layer p{font-size:24px;line-height:1.5;color:var(--fg2);letter-spacing:.005em}
+.layer.base{background:linear-gradient(90deg,rgba(255,255,255,.2),rgba(255,255,255,.095));border-left:3px solid #fff}
+.reuse-head{font-size:26px;letter-spacing:.13em;color:var(--p200);font-weight:500;line-height:1.4}
+.reuse-title{margin-top:11px;font-family:var(--serif);font-weight:700;font-size:42px;line-height:1.32;color:#fff}
+.reuse-chain{position:relative;margin-top:27px;display:flex;flex-direction:column;gap:25px}
+.reuse-chain::before{content:"";position:absolute;left:6px;top:15px;bottom:15px;width:1px;background:rgba(255,255,255,.3)}
+.reuse-step{position:relative;display:grid;grid-template-columns:15px 1fr;column-gap:25px;align-items:start}
+.reuse-step::before{content:"";width:13px;height:13px;border-radius:50%;background:#fff;margin-top:12px;box-shadow:0 0 0 6px rgba(255,255,255,.1)}
+.reuse-step b{display:block;font-family:var(--serif);font-weight:700;font-size:37px;line-height:1.28;color:#fff}
+.reuse-step span{display:block;margin-top:3px;font-size:25px;line-height:1.55;color:var(--fg2)}
+.reuse-note{margin-top:25px;padding-left:19px;border-left:2px solid var(--p300);font-family:var(--serif);font-weight:700;font-size:29px;line-height:1.5;color:#fff}
+
+/* S4 roles */
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;margin-top:33px;border-top:1.5px solid var(--hair)}
+.role{padding:29px 44px 10px 0}
+.role + .role{border-left:1.5px solid var(--hair);padding-left:47px}
+.role-top{display:flex;align-items:baseline;gap:18px;height:132px}
+.role-word{font-family:var(--serif);font-weight:900;font-size:112px;line-height:1.05;color:var(--p600);letter-spacing:.015em}
+.role-word.en{font-family:var(--num);font-weight:400;font-size:142px;line-height:.9;letter-spacing:-.01em}
+.role-word.small{font-size:104px}
+.role h3{margin-top:13px;font-size:30px;font-weight:600;line-height:1.48;letter-spacing:.015em;color:var(--ink)}
+.role ul{display:grid;gap:15px;margin-top:22px}
+.role li{position:relative;padding-left:24px;font-size:26px;line-height:1.58;color:var(--fg2);letter-spacing:.005em}
+.role li::before{content:"";position:absolute;left:0;top:.73em;width:11px;height:2px;background:var(--p400)}
+.role-foot{
+  width:100%;margin-top:28px;padding:18px 29px 19px;background:rgba(255,255,255,.64);border-left:3px solid var(--p500);
+  font-family:var(--serif);font-weight:700;font-size:35px;line-height:1.45;letter-spacing:.03em;color:var(--p700);
+}
+
+/* S5 trust */
+#s5 .title{font-size:78px}
+.trust-grid{display:grid;grid-template-columns:845px minmax(0,1fr);column-gap:95px;align-items:start;width:100%;margin-top:55px}
+.trust-big{font-family:var(--serif);font-weight:900;font-size:103px;line-height:1.28;letter-spacing:.018em;color:#fff}
+.trust-rule{width:100%;height:1px;background:rgba(255,255,255,.35);margin:29px 0 24px}
+.trust-copy{font-size:28px;line-height:1.72;color:var(--fg2);max-width:810px;letter-spacing:.012em}
+.trust-copy b{color:#fff;font-weight:600}
+.controls{margin-top:2px;display:flex;flex-direction:column}
+.control{
+  display:grid;grid-template-columns:74px minmax(0,1fr);column-gap:17px;align-items:start;
+  padding:19px 0 18px;border-top:1px solid rgba(255,255,255,.28);
+}
+.control:last-child{border-bottom:1px solid rgba(255,255,255,.28)}
+.control-no{font-family:var(--num);font-size:39px;line-height:1.3;letter-spacing:.04em;color:var(--p200)}
+.control h3{font-family:var(--serif);font-weight:700;font-size:39px;line-height:1.25;letter-spacing:.02em;color:#fff}
+.control p{margin-top:7px;font-size:25px;line-height:1.58;color:var(--fg2);letter-spacing:.005em}
+
+/* S6 boundary */
+.boundary-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:72px;width:100%;margin-top:32px}
+.bcol h3{
+  display:flex;align-items:center;gap:16px;padding-bottom:15px;border-bottom:1.5px solid var(--hair);
+  font-family:var(--serif);font-weight:700;font-size:39px;line-height:1.3;letter-spacing:.03em;
+}
+.bcol h3::before{content:"";width:11px;height:11px;border-radius:50%;background:currentColor;flex:none}
+.bcol.keep h3{color:var(--p700)}
+.bcol.stop h3{color:var(--red)}
+.bcol ol{margin-top:0}
+.bcol li{display:grid;grid-template-columns:43px minmax(0,1fr);column-gap:13px;padding:16px 0 17px;border-bottom:1px solid var(--hair);align-items:start}
+.bcol li .no{font-family:var(--num);font-size:28px;line-height:1.35;letter-spacing:.04em;color:var(--p400);padding-top:3px}
+.bcol.stop li .no{color:#bd7667}
+.bcol li b{display:block;font-size:28px;line-height:1.46;font-weight:600;color:var(--ink);letter-spacing:.012em}
+.bcol li p{margin-top:2px;font-size:24px;line-height:1.55;color:var(--fg2);letter-spacing:.004em}
+.boundary-call{
+  width:100%;margin-top:27px;padding:21px 32px 22px;background:var(--p700);color:#fff;
+  font-family:var(--serif);font-weight:700;font-size:40px;line-height:1.38;letter-spacing:.035em;
+  display:flex;align-items:center;gap:22px;
+}
+.boundary-call::before{content:"";width:4px;align-self:stretch;background:var(--p200);flex:none}
+.scope-note{margin-top:13px;font-size:21px;line-height:1.5;letter-spacing:.035em;color:var(--fg3)}
+
+/* S7 pricing */
+.price-meta{display:flex;align-items:center;flex-wrap:wrap;gap:10px 26px;margin-top:15px;font-size:25px;line-height:1.5;letter-spacing:.015em;color:var(--fg2)}
+.price-meta span{display:inline-flex;align-items:center;gap:26px;white-space:nowrap}
+.price-meta span + span::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--p300);flex:none}
+.price-meta .rec-note{color:var(--p700);font-weight:600}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:25px;width:100%;margin-top:27px}
+.tier{
+  position:relative;display:flex;flex-direction:column;padding:32px 38px 32px;min-height:570px;
+  background:rgba(255,255,255,.34);border:1px solid rgba(91,26,107,.14);border-radius:2px;
+}
+.tier.rec{
+  background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(250,245,255,.91));
+  box-shadow:0 24px 58px rgba(71,18,90,.105);
+}
+.tier.rec::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--p500)}
+.tier-top{display:flex;align-items:flex-start;justify-content:space-between;height:86px}
+.tier-no{font-family:var(--num);font-size:83px;line-height:.96;letter-spacing:.02em;color:var(--p500);font-variant-numeric:lining-nums tabular-nums}
+.tier.rec .tier-no{color:var(--p600)}
+.rec-tag{
+  margin-top:4px;padding:7px 17px 8px;border-radius:999px;background:var(--p600);color:#fff;
+  font-size:20px;font-weight:600;line-height:1;letter-spacing:.12em;white-space:nowrap;
+}
+.tier h3{
+  margin-top:9px;min-height:119px;font-family:var(--serif);font-weight:900;
+  font-size:45px;line-height:1.31;letter-spacing:.02em;color:var(--ink);
+}
+.tier-desc{margin-top:5px;min-height:122px;font-size:25px;line-height:1.6;letter-spacing:.012em;color:var(--fg2)}
+.tier-price{margin-top:auto;display:flex;align-items:baseline;gap:11px;line-height:1;color:var(--p700);white-space:nowrap}
+.tier-price .num{font-family:var(--num);font-size:140px;font-weight:400;line-height:.9;letter-spacing:-.025em;font-variant-numeric:lining-nums tabular-nums}
+.tier-price .unit{font-size:34px;font-weight:500;line-height:1.2;letter-spacing:.04em;color:var(--fg2);margin-left:2px}
+.tier.rec .tier-price{color:var(--p600)}
+.price-fine{width:100%;margin-top:18px;padding-top:13px;border-top:1px solid var(--hair);display:flex;flex-direction:column;gap:4px}
+.price-fine .restriction{font-size:23px;line-height:1.52;letter-spacing:.012em;color:var(--fg2)}
+.price-fine .validity{font-size:21px;line-height:1.5;letter-spacing:.04em;color:var(--fg3)}
+
+/* S8 closing */
+#s8{padding-top:66px}
+.closing .eyebrow{margin-top:0}
+.closing-line{margin-top:113px;font-family:var(--serif);font-weight:900;font-size:116px;line-height:1.25;letter-spacing:.022em;color:#fff;position:relative;z-index:2}
+.closing-line br{line-height:1.25}
+.closing-sub{margin-top:25px;font-family:var(--serif);font-weight:700;font-size:38px;line-height:1.5;letter-spacing:.06em;color:var(--p100);opacity:.92;position:relative;z-index:2}
+.closing-mark{
+  position:absolute;right:48px;top:220px;z-index:1;pointer-events:none;
+  font-family:var(--num);font-size:530px;line-height:1;letter-spacing:-.05em;color:rgba(236,225,242,.065);
+}
+.closing-contact{
+  position:relative;z-index:2;width:100%;margin-top:auto;padding-top:24px;border-top:1px solid rgba(255,255,255,.32);
+  display:grid;grid-template-columns:auto auto 1fr;column-gap:78px;align-items:end;
+}
+.cc-item{display:flex;flex-direction:column;gap:8px}
+.cc-item span{font-size:20px;line-height:1.2;letter-spacing:.18em;color:var(--p200)}
+.cc-item b{font-size:36px;line-height:1.22;font-weight:600;letter-spacing:.025em;color:#fff}
+.cc-item .phone{font-family:var(--num);font-size:48px;line-height:1.05;font-weight:400;letter-spacing:.04em}
+.cc-meta{margin-left:auto;text-align:right;font-size:23px;line-height:1.8;letter-spacing:.05em;color:var(--p200)}
+.cc-meta b{font-weight:500;color:#fff}
+
+/* responsive / motion / print */
+@media (prefers-reduced-motion: reduce){
+  .rv,.scene.active .rv{opacity:1!important;transform:none!important;transition:none!important}
+  .split .ch,.scene.active .split .ch{transform:none!important;transition:none!important}
+  .sheet,.scene.active .sheet{opacity:1!important;transition:none!important;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(var(--s,.95))!important}
+  .sheet-inner{animation:none!important}
+  .bg,#rail,.rl-fill{transition:none!important}
+}
+@media (prefers-contrast: more){
+  .layer{border-left-color:#fff}
+  .role li{color:#2b2033}
+}
+</style>
+</head>
+<body data-theme="plum">
+<div class="bg bg-light"></div>
+<div class="bg bg-plum"></div>
+<div id="grain"></div>
+
+<div id="viewport">
+<div id="stage">
+
+  <!-- 01 封面 -->
+  <section class="scene plum cover" id="s1" data-theme="plum" data-label="封面">
+    <div class="topbar rv">
+      <b>常威律师团队</b><span>破产管理系统</span><span>产品介绍与报价</span><em>2026.12</em>
+    </div>
+
+    <h1 class="cv-title"><span class="split" data-split>破产管理系统</span></h1>
+    <p class="cv-sub rv">把破产案件从收案到终结，做成可复核的作业链</p>
+
+    <ul class="facts rv">
+      <li>已在办案中使用</li>
+      <li>AI 读 · 脚本算 · 律师签</li>
+      <li>关键结论可溯源</li>
+    </ul>
+
+    <p class="cv-quote rv">
+      我们做的不是又一个 AI 工具，<br>
+      是把案件从收案到终结的每一步，<br>
+      变成<b>可调用</b>、<b>可校验</b>、<b>可追溯</b>的流程。
+    </p>
+    <div class="cv-foot rv"><b>常威律师团队</b><span>产品介绍与报价 · 2026.12</span></div>
+
+    <div class="docs" aria-hidden="true">
+      <div class="sheet db" style="--x:10px;--y:170px;--r:-14deg;--s:.94;--z:2;--d:2">
+        <div class="sheet-inner">
+          <div class="sh-top"><span>债权申报材料</span><span>01</span></div>
+          <h3>债权申报表</h3>
+          <div class="sh-rule"></div>
+          <div class="sh-row"><span>申报主体</span><b>已登记</b></div>
+          <div class="sh-row"><span>申报金额</span><i></i></div>
+          <div class="sh-row"><span>计息区间</span><i></i></div>
+          <div class="sh-lines"><i style="width:93%"></i><i style="width:78%"></i><i style="width:88%"></i><i style="width:61%"></i><i style="width:84%"></i></div>
+          <div class="sh-seal">收件</div>
+        </div>
+      </div>
+
+      <div class="sheet db" style="--x:390px;--y:18px;--r:10deg;--s:.94;--z:3;--d:1">
+        <div class="sheet-inner">
+          <div class="sh-top"><span>会议材料</span><span>05</span></div>
+          <h3>一债会资料</h3>
+          <div class="sh-rule"></div>
+          <div class="sh-lines"><i style="width:91%"></i><i style="width:72%"></i><i style="width:86%"></i><i style="width:67%"></i><i style="width:94%"></i><i style="width:55%"></i><i style="width:82%"></i><i style="width:63%"></i></div>
+          <div class="sh-seal">核对</div>
+        </div>
+      </div>
+
+      <div class="sheet db" style="--x:54px;--y:452px;--r:6deg;--s:.93;--z:4;--d:3">
+        <div class="sheet-inner">
+          <div class="sh-top"><span>财产与分配</span><span>08</span></div>
+          <h3>分配方案</h3>
+          <div class="sh-rule"></div>
+          <div class="sh-row"><span>可供分配财产</span><i></i></div>
+          <div class="sh-row"><span>债权确认表</span><i></i></div>
+          <div class="sh-lines"><i style="width:85%"></i><i style="width:93%"></i><i style="width:74%"></i><i style="width:88%"></i><i style="width:62%"></i></div>
+          <div class="sh-seal">复核</div>
+        </div>
+      </div>
+
+      <div class="sheet db" style="--x:446px;--y:428px;--r:13deg;--s:.93;--z:5;--d:4">
+        <div class="sheet-inner">
+          <div class="sh-top"><span>结案材料</span><span>10</span></div>
+          <h3>终结报告</h3>
+          <div class="sh-rule"></div>
+          <div class="sh-lines"><i style="width:84%"></i><i style="width:73%"></i><i style="width:90%"></i><i style="width:58%"></i><i style="width:80%"></i><i style="width:69%"></i></div>
+          <div class="sh-seal">归档</div>
+        </div>
+      </div>
+
+      <div class="sheet" style="--x:236px;--y:252px;--r:-4deg;--s:1.07;--z:6;--d:0">
+        <div class="sheet-inner">
+          <div class="sh-top"><span>管理人工作文书</span><span>04</span></div>
+          <h3>债权审查报告</h3>
+          <div class="sh-rule"></div>
+          <div class="sh-row"><span>申报主体</span><b>某科技公司</b></div>
+          <div class="sh-row"><span>申报金额</span><i></i></div>
+          <div class="sh-row"><span>审查认定</span><b>部分确认</b></div>
+          <div class="sh-lines"><i style="width:94%"></i><i style="width:79%"></i><i style="width:91%"></i><i style="width:67%"></i><i style="width:87%"></i><i style="width:58%"></i><i style="width:76%"></i></div>
+          <div class="sh-seal">复核</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 十阶段 -->
+  <section class="scene light overview" id="s2" data-theme="light" data-label="十阶段">
+    <div class="watermark" aria-hidden="true">10</div>
+    <div class="eyebrow rv">业务全貌</div>
+    <h2 class="title"><span class="split" data-split>一个案件，十段连续作业</span></h2>
+    <p class="lead rv">这不是十件孤立的事。材料、事实、计算、文书与复核记录，沿同一条作业链往下走。</p>
+
+    <div class="stages">
+      <div class="stage-node rv"><span class="stage-no">01</span><h3>收案建案</h3></div>
+      <div class="stage-node rv"><span class="stage-no">02</span><h3>受理与申报通知</h3></div>
+      <div class="stage-node rv"><span class="stage-no">03</span><h3>接管与尽调</h3></div>
+      <div class="stage-node rv"><span class="stage-no">04</span><h3>债权审查</h3></div>
+      <div class="stage-node rv"><span class="stage-no">05</span><h3>一债会</h3></div>
+      <div class="stage-node rv"><span class="stage-no">06</span><h3>表决与宣告</h3></div>
+      <div class="stage-node rv"><span class="stage-no">07</span><h3>财产变价</h3></div>
+      <div class="stage-node rv"><span class="stage-no">08</span><h3>分配</h3></div>
+      <div class="stage-node rv"><span class="stage-no">09</span><h3>终结注销</h3></div>
+      <div class="stage-node rv"><span class="stage-no">10</span><h3>档案归档</h3></div>
+    </div>
+
+    <div class="verdict rv">
+      <span>同一个数字</span>
+      <p>会在债权表、会议报告、分配方案和终结文书里反复出现。</p>
+    </div>
+  </section>
+
+  <!-- 03 架构 -->
+  <section class="scene plum architecture" id="s3" data-theme="plum" data-label="系统架构">
+    <div class="eyebrow rv">系统架构</div>
+    <h2 class="title"><span class="split" data-split>一套案卷，贯穿整条作业链</span></h2>
+    <p class="lead rv">以案件标准目录为数据底座，源件与产出分开保存；上游确认过的数据，继续进入下游文书。</p>
+
+    <div class="arch-grid">
+      <div class="arch-stack">
+        <div class="layer rv"><span class="no">01</span><h3>规则资产层</h3><p>阶段规则 · 标准目录 · 文书模板 · 校验规则</p></div>
+        <div class="layer rv"><span class="no">02</span><h3>执行层</h3><p>AI 理解材料 · 脚本计算校验 · 律师复核签认</p></div>
+        <div class="layer rv"><span class="no">03</span><h3>共享能力层</h3><p>OCR · 检索 · 计算 · 排版 · 法条核验 · 可信溯源</p></div>
+        <div class="layer base rv"><span class="no">04</span><h3>案件数据底座</h3><p>源件区与产出区 · 一案一清 · 唯一事实来源</p></div>
+      </div>
+
+      <div class="reuse">
+        <div class="reuse-head rv">上游结果进入下游</div>
+        <h3 class="reuse-title rv">数据继续往下走</h3>
+        <div class="reuse-chain">
+          <div class="reuse-step rv"><div><b>债权审查结果</b><span>进入债权表与一债会材料</span></div></div>
+          <div class="reuse-step rv"><div><b>财产与债权数据</b><span>进入分配测算</span></div></div>
+          <div class="reuse-step rv"><div><b>分配结果与履职记录</b><span>进入终结文书</span></div></div>
+        </div>
+        <p class="reuse-note rv">材料不靠复制粘贴进入下一阶段。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 人机分工 -->
+  <section class="scene light roles-scene" id="s4" data-theme="light" data-label="人机分工">
+    <div class="eyebrow rv">人机分工</div>
+    <h2 class="title"><span class="split" data-split>AI 读，脚本算，律师签</span></h2>
+    <p class="lead rv">把各自擅长的事分开，也让责任落在该落的地方。</p>
+
+    <div class="roles">
+      <div class="role rv">
+        <div class="role-top"><span class="role-word en">AI</span></div>
+        <h3>理解材料，形成可改的初稿</h3>
+        <ul>
+          <li>读取扫描件，提取主体、金额、日期与担保</li>
+          <li>跨材料整理时间线，归纳证据缺口</li>
+          <li>按模板起草初稿，解释金额差额</li>
+        </ul>
+      </div>
+
+      <div class="role rv">
+        <div class="role-top"><span class="role-word small">脚本</span></div>
+        <h3>固定口径，算完再校验</h3>
+        <ul>
+          <li>利息、税费、管理人报酬</li>
+          <li>表决计票与分配测算</li>
+          <li>金额、日期与证据的交叉校验</li>
+        </ul>
+      </div>
+
+      <div class="role rv">
+        <div class="role-top"><span class="role-word small">律师</span></div>
+        <h3>回原件，作判断，签认</h3>
+        <ul>
+          <li>核对证据真实性与证明力</li>
+          <li>判断债权性质、担保与争议</li>
+          <li>事实取舍、法律定性与对外定稿</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="role-foot rv">模型输出只是作业链中的一段，不是最终结论。</div>
+  </section>
+
+  <!-- 05 可信 -->
+  <section class="scene plum trust-scene" id="s5" data-theme="plum" data-label="可信溯源">
+    <div class="eyebrow rv">输出稳定</div>
+    <h2 class="title"><span class="split" data-split>可信，不靠模型自觉</span></h2>
+
+    <div class="trust-grid">
+      <div class="trust-left rv">
+        <p class="trust-big">每一个关键结论，<br>都能回到原件。</p>
+        <div class="trust-rule"></div>
+        <p class="trust-copy">关键金额、日期和结论，保留<b>来源文件、页码或锚点、证据等级和核验状态</b>。没有出处的金额，不进入正式稿；缺项和冲突，不靠润色抹平。</p>
+      </div>
+
+      <div class="controls">
+        <div class="control rv"><div class="control-no">01</div><div><h3>标准目录</h3><p>源件与产出分区；旧稿不能覆盖新材料。</p></div></div>
+        <div class="control rv"><div class="control-no">02</div><div><h3>确定性脚本</h3><p>金额、利息、税费、报酬、计票与分配按固定口径计算。</p></div></div>
+        <div class="control rv"><div class="control-no">03</div><div><h3>跨文书校验</h3><p>同一主体、同一金额、同一关键日期，跨文书比对。</p></div></div>
+        <div class="control rv"><div class="control-no">04</div><div><h3>双门禁</h3><p>开工前查材料与任务范围，交付前查一致性与缺项。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 边界 -->
+  <section class="scene light boundary-scene" id="s6" data-theme="light" data-label="适用边界">
+    <div class="eyebrow rv">适用边界</div>
+    <h2 class="title"><span class="split" data-split>该停的时候，会停住</span></h2>
+    <p class="lead rv">它是管理人的作业辅助，不是自动定稿机。低质量扫描件、证据冲突、无法确认的法律问题，不会被悄悄补全，而是标待核验，或直接阻断。</p>
+
+    <div class="boundary-grid">
+      <div class="bcol keep rv">
+        <h3>系统负责推进</h3>
+        <ol>
+          <li><span class="no">01</span><div><b>读取与整理</b><p>识别扫描件，提取主体、金额、日期和担保信息，整理时间线。</p></div></li>
+          <li><span class="no">02</span><div><b>计算与校验</b><p>利息、税费、报酬、计票与分配按固定口径计算，差额保留。</p></div></li>
+          <li><span class="no">03</span><div><b>起草与门禁</b><p>按模板生成可编辑初稿，做跨文书一致性检查，缺项拦下。</p></div></li>
+        </ol>
+      </div>
+      <div class="bcol stop rv">
+        <h3>边界交回律师</h3>
+        <ol>
+          <li><span class="no">01</span><div><b>证据真实性</b><p>回原件核对，不由模型判断。</p></div></li>
+          <li><span class="no">02</span><div><b>法律定性</b><p>债权性质、担保权利、取回权、抵销权、撤销权与表决口径。</p></div></li>
+          <li><span class="no">03</span><div><b>对外定稿</b><p>事实取舍、法律判断与最终签认，由律师完成。</p></div></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="boundary-call rv">自动定稿，不在当前能力边界内。</div>
+    <p class="scope-note rv">当前主链以破产清算为核心；强制清算、个人债务集中清理可复用部分能力。</p>
+  </section>
+
+  <!-- 07 报价 -->
+  <section class="scene light pricing-scene" id="s7" data-theme="light" data-label="三档报价">
+    <div class="eyebrow rv">报价方案</div>
+    <h2 class="title"><span class="split" data-split>三档方案，一次性授权</span></h2>
+    <p class="price-meta rv">
+      <span class="rec-note">推荐两档：01、02</span>
+      <span>不设年度授权费</span>
+      <span>以上价格均为不含税价</span>
+    </p>
+
+    <div class="tiers">
+      <article class="tier rec rv">
+        <div class="tier-top"><span class="tier-no">01</span><span class="rec-tag">推荐</span></div>
+        <h3>标准私有化授权</h3>
+        <p class="tier-desc">非独家；不交源码</p>
+        <div class="tier-price"><span class="num">9.8</span><span class="unit">万元</span></div>
+      </article>
+
+      <article class="tier rec rv">
+        <div class="tier-top"><span class="tier-no">02</span><span class="rec-tag">推荐</span></div>
+        <h3>源码可改</h3>
+        <p class="tier-desc">非独家；交付源码；<br>可内部修改；不可转售</p>
+        <div class="tier-price"><span class="num">16.8</span><span class="unit">万元</span></div>
+      </article>
+
+      <article class="tier rv">
+        <div class="tier-top"><span class="tier-no">03</span></div>
+        <h3>排他使用，<br>报价方保留自用</h3>
+        <p class="tier-desc">第三方不得使用；<br>报价方及团队保留自用；<br>交付源码</p>
+        <div class="tier-price"><span class="num">28.8</span><span class="unit">万元</span></div>
+      </article>
+    </div>
+
+    <div class="price-fine rv">
+      <p class="restriction">一次性授权，仅限交付版本；不得转售、白标、对外提供SaaS；具体以正式合同为准。</p>
+      <p class="validity">报价方：常威律师团队　·　报价日期：2026年12月24日　·　有效期：30 日　·　币种：人民币</p>
+    </div>
+  </section>
+
+  <!-- 08 收尾 -->
+  <section class="scene plum closing" id="s8" data-theme="plum" data-label="联系">
+    <div class="eyebrow rv">常威律师团队 · 破产管理系统</div>
+    <h2 class="closing-line">
+      <span class="split" data-split>把重复留给系统，</span><br>
+      <span class="split" data-split style="--d:220ms">把判断留给律师。</span>
+    </h2>
+    <p class="closing-sub rv">从第一份材料，到最后一本归档卷。</p>
+
+    <div class="closing-mark" aria-hidden="true">10</div>
+
+    <div class="closing-contact rv">
+      <div class="cc-item"><span>联系人</span><b>楼军有</b></div>
+      <div class="cc-item"><span>联系方式</span><b class="phone">18267095817</b></div>
+      <div class="cc-meta">
+        报价方：<b>常威律师团队</b><br>
+        报价日期：2026年12月24日　·　有效期：30 日
+      </div>
+    </div>
+  </section>
+
+  <!-- rail -->
+  <div id="rail" aria-label="放映控制">
+    <div class="rl-brand">破产管理系统</div>
+    <div class="rl-track" id="rlTrack" aria-label="页面进度">
+      <div class="rl-line"></div>
+      <div class="rl-fill" id="rlFill"></div>
+    </div>
+    <div class="rl-right">
+      <span class="rl-count" id="rlCount">01 / 08</span>
+      <div class="rl-nav">
+        <button class="rl-btn" id="bPrev" type="button" aria-label="上一页" title="上一页 ←">‹</button>
+        <button class="rl-btn" id="bNext" type="button" aria-label="下一页" title="下一页 → / 空格">›</button>
+      </div>
+      <button class="rl-full" id="bFull" type="button" aria-label="进入全屏" title="全屏 F">全屏</button>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<noscript>
+  <div style="position:fixed;inset:0;display:grid;place-items:center;background:#2c0a38;color:#fff;font:28px/1.7 'PingFang SC',sans-serif;z-index:99;padding:40px;text-align:center">
+    请启用 JavaScript 后打开本放映页面。
+  </div>
+</noscript>
+
+<script>
+(async function(){
+  'use strict';
+
+  var $ = function(sel, el){ return (el || document).querySelector(sel); };
+  var $$ = function(sel, el){ return Array.prototype.slice.call((el || document).querySelectorAll(sel)); };
+  var scenes = $$('.scene');
+  var stage = $('#stage');
+  var track = $('#rlTrack');
+  var fill = $('#rlFill');
+  var count = $('#rlCount');
+  var prevBtn = $('#bPrev');
+  var nextBtn = $('#bNext');
+  var fullBtn = $('#bFull');
+  var body = document.body;
+  var current = -1;
+  var nodes = [];
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ───── editable content: content.json is the source for the public site ───── */
+  var ESC = {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'};
+  function esc(v){ return String(v == null ? '' : v).replace(/[&<>"']/g, function(ch){ return ESC[ch]; }); }
+  function rich(v){
+    return esc(v).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/\r?\n/g, '<br>');
+  }
+  function setText(el, v){ if(el && v != null) el.textContent = String(v); }
+  function setHTML(el, v){ if(el && v != null) el.innerHTML = String(v); }
+  function setRich(el, v){ if(el && v != null) el.innerHTML = rich(v); }
+  function pad2(n){ return String(n).padStart(2, '0'); }
+  function asArray(v){ return Array.isArray(v) ? v : []; }
+
+  function hydrate(c){
+    if(!c || typeof c !== 'object') return false;
+    var cover = c.cover || {}, overview = c.overview || {}, arch = c.architecture || {};
+    var roles = c.roles || {}, trust = c.trust || {}, boundary = c.boundary || {};
+    var pricing = c.pricing || {}, closing = c.closing || {}, contact = c.contact || {};
+    var stages = asArray(overview.stages);
+
+    document.title = (c.product || '破产管理系统') + ' · 产品介绍与报价';
+
+    /* cover */
+    var tb = $$('#s1 .topbar > *');
+    setText(tb[0], c.brand); setText(tb[1], c.product); setText(tb[2], cover.eyebrow); setText(tb[3], cover.period);
+    setText($('#s1 .cv-title .split'), cover.title);
+    setText($('#s1 .cv-sub'), cover.subtitle);
+    if(cover.quote != null) setRich($('#s1 .cv-quote'), cover.quote);
+    setHTML($('#s1 .facts'), asArray(cover.chips).map(function(v){ return '<li>' + esc(v) + '</li>'; }).join(''));
+    setText($('#s1 .cv-foot b'), c.brand);
+    setText($('#s1 .cv-foot span'), cover.footer);
+
+    /* overview */
+    setText($('#s2 .watermark'), String(stages.length));
+    setText($('#s2 .eyebrow'), overview.eyebrow);
+    setText($('#s2 .title .split'), overview.title);
+    setText($('#s2 .lead'), overview.lead);
+    setHTML($('#s2 .stages'), stages.map(function(name, i){
+      return '<div class="stage-node rv"><span class="stage-no">' + pad2(i + 1) + '</span><h3>' + esc(name) + '</h3></div>';
+    }).join(''));
+    setText($('#s2 .verdict span'), overview.verdictLead);
+    setText($('#s2 .verdict p'), overview.verdict);
+
+    /* architecture */
+    setText($('#s3 .eyebrow'), arch.eyebrow);
+    setText($('#s3 .title .split'), arch.title);
+    setText($('#s3 .lead'), arch.lead);
+    var layers = asArray(arch.layers);
+    setHTML($('#s3 .arch-stack'), layers.map(function(layer, i){
+      return '<div class="layer' + (i === layers.length - 1 ? ' base' : '') + ' rv"><span class="no">' + pad2(i + 1) + '</span><h3>' + esc(layer.name) + '</h3><p>' + esc(layer.detail) + '</p></div>';
+    }).join(''));
+    setText($('#s3 .reuse-head'), arch.reuseLead);
+    setText($('#s3 .reuse-title'), arch.reuseTitle);
+    setHTML($('#s3 .reuse-chain'), asArray(arch.reuse).map(function(item){
+      return '<div class="reuse-step rv"><div><b>' + esc(item.title) + '</b><span>' + esc(item.detail) + '</span></div></div>';
+    }).join(''));
+    setText($('#s3 .reuse-note'), arch.reuseNote);
+
+    /* roles */
+    setText($('#s4 .eyebrow'), roles.eyebrow);
+    setText($('#s4 .title .split'), roles.title);
+    setText($('#s4 .lead'), roles.lead);
+    setHTML($('#s4 .roles'), asArray(roles.items).map(function(item){
+      var word = String(item.word == null ? '' : item.word);
+      var wordClass = /^[\x00-\x7F]+$/.test(word.trim()) ? ' en' : ' small';
+      var points = asArray(item.points).map(function(p){ return '<li>' + esc(p) + '</li>'; }).join('');
+      return '<div class="role rv"><div class="role-top"><span class="role-word' + wordClass + '">' + esc(word) + '</span></div><h3>' + esc(item.heading) + '</h3><ul>' + points + '</ul></div>';
+    }).join(''));
+    setText($('#s4 .role-foot'), roles.footnote);
+
+    /* trust */
+    setText($('#s5 .eyebrow'), trust.eyebrow);
+    setText($('#s5 .title .split'), trust.title);
+    if(trust.headline != null) setRich($('#s5 .trust-big'), trust.headline);
+    if(trust.body != null) setRich($('#s5 .trust-copy'), trust.body);
+    setHTML($('#s5 .controls'), asArray(trust.controls).map(function(item, i){
+      return '<div class="control rv"><div class="control-no">' + pad2(i + 1) + '</div><div><h3>' + esc(item.title) + '</h3><p>' + esc(item.detail) + '</p></div></div>';
+    }).join(''));
+
+    /* boundary */
+    setText($('#s6 .eyebrow'), boundary.eyebrow);
+    setText($('#s6 .title .split'), boundary.title);
+    setText($('#s6 .lead'), boundary.lead);
+    setText($('#s6 .bcol.keep h3'), boundary.keepTitle);
+    setText($('#s6 .bcol.stop h3'), boundary.stopTitle);
+    function renderBoundaryList(list){
+      return asArray(list).map(function(item, i){
+        return '<li><span class="no">' + pad2(i + 1) + '</span><div><b>' + esc(item.title) + '</b><p>' + esc(item.detail) + '</p></div></li>';
+      }).join('');
+    }
+    setHTML($('#s6 .bcol.keep ol'), renderBoundaryList(boundary.keep));
+    setHTML($('#s6 .bcol.stop ol'), renderBoundaryList(boundary.stop));
+    setText($('#s6 .boundary-call'), boundary.verdict);
+    setText($('#s6 .scope-note'), boundary.scope);
+
+    /* pricing */
+    setText($('#s7 .eyebrow'), pricing.eyebrow);
+    setText($('#s7 .title .split'), pricing.title);
+    var tiers = asArray(pricing.tiers);
+    var rec = tiers.filter(function(t){ return !!t.recommended; });
+    var cnCount = ['零','一','两','三','四','五','六'];
+    var meta = [];
+    if(rec.length) meta.push('<span class="rec-note">推荐' + (cnCount[rec.length] || rec.length) + '档：' + rec.map(function(t){ return esc(t.number); }).join('、') + '</span>');
+    if(pricing.noteAnnual != null) meta.push('<span>' + esc(pricing.noteAnnual) + '</span>');
+    if(pricing.noteTax != null) meta.push('<span>' + esc(pricing.noteTax) + '</span>');
+    setHTML($('#s7 .price-meta'), meta.join(''));
+    setHTML($('#s7 .tiers'), tiers.map(function(t){
+      var isRec = !!t.recommended;
+      var name = esc(t.name).replace('，', '，<br>');
+      return '<article class="tier' + (isRec ? ' rec' : '') + ' rv">' +
+        '<div class="tier-top"><span class="tier-no">' + esc(t.number) + '</span>' + (isRec ? '<span class="rec-tag">推荐</span>' : '') + '</div>' +
+        '<h3>' + name + '</h3>' +
+        '<p class="tier-desc">' + rich(t.description == null ? '' : t.description) + '</p>' +
+        '<div class="tier-price"><span class="num">' + esc(t.price) + '</span><span class="unit">' + esc(t.unit) + '</span></div>' +
+      '</article>';
+    }).join(''));
+    setText($('#s7 .restriction'), pricing.restriction);
+    setText($('#s7 .validity'), '报价方：' + (c.brand || '') + '　·　报价日期：' + (pricing.quoteDate || '') + '　·　有效期：' + (pricing.validity || '') + '　·　币种：' + (pricing.currency || ''));
+
+    /* closing */
+    setText($('#s8 .eyebrow'), closing.eyebrow);
+    var lines = String(closing.headline == null ? '' : closing.headline).split(/\r?\n/).filter(function(x){ return x.length > 0; });
+    setHTML($('#s8 .closing-line'), lines.map(function(line, i){
+      return '<span class="split" data-split' + (i ? ' style="--d:220ms"' : '') + '>' + esc(line) + '</span>';
+    }).join('<br>'));
+    setText($('#s8 .closing-sub'), closing.subtitle);
+    setText($('#s8 .closing-mark'), String(stages.length));
+    setText($('#s8 .cc-item:nth-child(1) span'), contact.label);
+    setText($('#s8 .cc-item:nth-child(1) b'), contact.name);
+    setText($('#s8 .cc-item:nth-child(2) span'), contact.methodLabel);
+    setText($('#s8 .cc-item:nth-child(2) b'), contact.method);
+    setHTML($('#s8 .cc-meta'), '报价方：<b>' + esc(c.brand) + '</b><br>报价日期：' + esc(pricing.quoteDate) + '　·　有效期：' + esc(pricing.validity));
+    setText($('#rail .rl-brand'), c.product);
+    return true;
+  }
+
+  async function loadContent(){
+    if(location.protocol === 'file:'){ window.__contentStatus = 'local-fallback'; return null; }
+    try{
+      var res = await fetch('content.json?ts=' + Date.now(), {cache:'no-store'});
+      if(!res.ok) throw new Error('HTTP ' + res.status);
+      var data = await res.json();
+      hydrate(data);
+      window.__contentStatus = 'remote';
+      window.__siteContent = data;
+      return data;
+    }catch(err){
+      window.__contentStatus = 'fallback';
+      console.warn('content.json 未加载，页面使用内置文案。', err);
+      return null;
+    }
+  }
+  await loadContent();
+
+  /* split headline into animated characters */
+  $$('[data-split]').forEach(function(el){
+    var text = el.textContent;
+    el.setAttribute('aria-label', text);
+    el.textContent = '';
+    Array.from(text).forEach(function(ch, i){
+      var span = document.createElement('span');
+      span.className = 'ch';
+      span.style.setProperty('--c', i);
+      span.setAttribute('aria-hidden', 'true');
+      span.textContent = ch;
+      el.appendChild(span);
+    });
+  });
+
+  /* stagger every reveal element by DOM order inside its scene */
+  scenes.forEach(function(sc){
+    $$('.rv', sc).forEach(function(el, i){ el.style.setProperty('--i', i); });
+  });
+
+  /* fit the fixed 1920 × 1080 stage into the viewport */
+  function fit(){
+    var s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    stage.style.setProperty('--s', s);
+  }
+  fit();
+  window.addEventListener('resize', fit, {passive:true});
+
+  /* rail nodes */
+  scenes.forEach(function(sc, i){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'rl-node';
+    b.style.left = (scenes.length === 1 ? 0 : (i / (scenes.length - 1) * 100)) + '%';
+    b.setAttribute('aria-label', '第 ' + (i + 1) + ' 页：' + (sc.dataset.label || ''));
+    b.title = (sc.dataset.label || '');
+    var tip = document.createElement('em');
+    tip.textContent = sc.dataset.label || '';
+    b.appendChild(tip);
+    b.addEventListener('click', function(ev){ ev.stopPropagation(); go(i + 1); });
+    track.appendChild(b);
+    nodes.push(b);
+  });
+
+  function paint(){
+    scenes.forEach(function(sc, i){
+      var on = i === current;
+      sc.classList.toggle('active', on);
+      sc.setAttribute('aria-hidden', on ? 'false' : 'true');
+    });
+    var sc = scenes[current];
+    body.dataset.theme = sc.dataset.theme || 'plum';
+    count.textContent = String(current + 1).padStart(2, '0') + ' / ' + String(scenes.length).padStart(2, '0');
+    fill.style.width = (current / (scenes.length - 1) * 100) + '%';
+    nodes.forEach(function(n, i){
+      n.classList.toggle('act', i === current);
+      n.classList.toggle('past', i < current);
+      if(i === current){ n.setAttribute('aria-current', 'page'); } else { n.removeAttribute('aria-current'); }
+    });
+  }
+
+  function go(n, silent){
+    n = Math.max(1, Math.min(scenes.length, Number(n) || 1));
+    var idx = n - 1;
+    if(idx === current) return;
+    current = idx;
+    paint();
+    if(!silent){
+      try { history.replaceState(null, '', '#' + n); } catch(e) {}
+    }
+  }
+  function next(){ go(current + 2); }
+  function prev(){ go(current); }
+
+  prevBtn.addEventListener('click', function(ev){ ev.stopPropagation(); prev(); });
+  nextBtn.addEventListener('click', function(ev){ ev.stopPropagation(); next(); });
+
+  /* click the slide to advance, except on controls */
+  $('#viewport').addEventListener('click', function(ev){
+    if(ev.target.closest('button, a')) return;
+    next();
+  });
+
+  /* keyboard */
+  window.addEventListener('keydown', function(ev){
+    if(ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    var k = ev.key;
+    if(k === 'ArrowRight' || k === ' ' || k === 'PageDown' || k === 'Enter'){
+      ev.preventDefault(); next();
+    } else if(k === 'ArrowLeft' || k === 'PageUp' || k === 'Backspace'){
+      ev.preventDefault(); prev();
+    } else if(k === 'Home'){
+      ev.preventDefault(); go(1);
+    } else if(k === 'End'){
+      ev.preventDefault(); go(scenes.length);
+    } else if(/^[1-9]$/.test(k)){
+      if(Number(k) <= scenes.length){ ev.preventDefault(); go(Number(k)); }
+    } else if(k === 'f' || k === 'F'){
+      ev.preventDefault(); toggleFullscreen();
+    }
+  });
+
+  /* fullscreen */
+  function toggleFullscreen(){
+    if(!document.fullscreenElement){
+      var p = document.documentElement.requestFullscreen && document.documentElement.requestFullscreen();
+      if(p && p.catch) p.catch(function(){});
+    } else if(document.exitFullscreen){
+      var q = document.exitFullscreen();
+      if(q && q.catch) q.catch(function(){});
+    }
+  }
+  fullBtn.addEventListener('click', function(ev){ ev.stopPropagation(); toggleFullscreen(); });
+  document.addEventListener('fullscreenchange', function(){
+    var on = !!document.fullscreenElement;
+    fullBtn.textContent = on ? '退出' : '全屏';
+    fullBtn.setAttribute('aria-label', on ? '退出全屏' : '进入全屏');
+    fullBtn.title = on ? '退出全屏 F' : '全屏 F';
+  });
+
+  /* pointer glow, very subtle and skipped for reduced motion */
+  if(!reduceMotion){
+    var ticking = false, px = 73, py = 34;
+    window.addEventListener('pointermove', function(ev){
+      if(ev.pointerType && ev.pointerType !== 'mouse' && ev.pointerType !== 'pen') return;
+      px = Math.max(0, Math.min(100, ev.clientX / window.innerWidth * 100));
+      py = Math.max(0, Math.min(100, ev.clientY / window.innerHeight * 100));
+      if(ticking) return;
+      ticking = true;
+      requestAnimationFrame(function(){
+        document.documentElement.style.setProperty('--lx', px.toFixed(1) + '%');
+        document.documentElement.style.setProperty('--ly', py.toFixed(1) + '%');
+        ticking = false;
+      });
+    }, {passive:true});
+  }
+
+  /* hash changes and deep links */
+  window.addEventListener('hashchange', function(){
+    var n = parseInt(location.hash.slice(1), 10);
+    if(n >= 1 && n <= scenes.length) go(n, true);
+  });
+
+  /* initial slide, after layout settles so the entrance animation runs */
+  var start = parseInt(location.hash.slice(1), 10);
+  if(!(start >= 1 && start <= scenes.length)) start = 1;
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){ go(start); }); });
+
+  window.__deck = { go: go, next: next, prev: prev };
+})();
+</script>
+</body>
+</html>

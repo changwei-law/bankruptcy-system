@@ -1,0 +1,418 @@
+content:
+  - name: site
+    label: "网页内容"
+    type: file
+    path: content.json
+    operations: false
+    fields:
+      - name: brand
+        label: "报价方 / 团队名称"
+        type: string
+        required: true
+
+      - name: product
+        label: "产品名称"
+        type: string
+        required: true
+
+      - name: cover
+        label: "01 封面"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "栏目标签"
+            type: string
+            required: true
+          - name: period
+            label: "封面日期"
+            type: string
+            description: "例如：2026.12"
+            required: true
+          - name: title
+            label: "主标题"
+            type: string
+            required: true
+          - name: subtitle
+            label: "副标题"
+            type: text
+            required: true
+          - name: chips
+            label: "三枚要点标签"
+            type: string
+            list:
+              min: 3
+              max: 3
+            required: true
+          - name: quote
+            label: "封面引言"
+            type: text
+            description: "支持换行；用 **文字** 可将文字加粗显示。"
+            required: true
+          - name: footer
+            label: "封面落款"
+            type: string
+            required: true
+
+      - name: overview
+        label: "02 业务全貌"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "栏目标签"
+            type: string
+            required: true
+          - name: title
+            label: "标题"
+            type: string
+            required: true
+          - name: lead
+            label: "导语"
+            type: text
+            required: true
+          - name: stages
+            label: "十个阶段（顺序固定）"
+            type: string
+            list:
+              min: 10
+              max: 10
+            required: true
+          - name: verdictLead
+            label: "结论侧标"
+            type: string
+            required: true
+          - name: verdict
+            label: "结论正文"
+            type: text
+            required: true
+
+      - name: architecture
+        label: "03 系统架构"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "栏目标签"
+            type: string
+            required: true
+          - name: title
+            label: "标题"
+            type: string
+            required: true
+          - name: lead
+            label: "导语"
+            type: text
+            required: true
+          - name: layers
+            label: "四层架构（由下至上的最后一层自动高亮）"
+            type: object
+            list:
+              min: 4
+              max: 4
+              collapsible: true
+              summary: "{index}. {name}"
+            required: true
+            fields:
+              - name: name
+                label: "层名称"
+                type: string
+                required: true
+              - name: detail
+                label: "内容"
+                type: text
+                required: true
+          - name: reuseLead
+            label: "下游复用标签"
+            type: string
+            required: true
+          - name: reuseTitle
+            label: "下游复用标题"
+            type: string
+            required: true
+          - name: reuse
+            label: "下游复用三步"
+            type: object
+            list:
+              min: 3
+              max: 3
+              collapsible: true
+              summary: "{index}. {title}"
+            required: true
+            fields:
+              - name: title
+                label: "步骤"
+                type: string
+                required: true
+              - name: detail
+                label: "说明"
+                type: text
+                required: true
+          - name: reuseNote
+            label: "底部注"
+            type: text
+            required: true
+
+      - name: roles
+        label: "04 人机分工"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "栏目标签"
+            type: string
+            required: true
+          - name: title
+            label: "标题"
+            type: string
+            required: true
+          - name: lead
+            label: "导语"
+            type: text
+            required: true
+          - name: items
+            label: "三个角色"
+            type: object
+            list:
+              min: 3
+              max: 3
+              collapsible: true
+              summary: "{index}. {word}"
+            required: true
+            fields:
+              - name: word
+                label: "大字标签（如 AI / 脚本 / 律师）"
+                type: string
+                required: true
+              - name: heading
+                label: "小标题"
+                type: string
+                required: true
+              - name: points
+                label: "三条要点"
+                type: string
+                list:
+                  min: 3
+                  max: 3
+                required: true
+          - name: footnote
+            label: "底部结论"
+            type: text
+            required: true
+
+      - name: trust
+        label: "05 可信与稳定"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "栏目标签"
+            type: string
+            required: true
+          - name: title
+            label: "标题"
+            type: string
+            required: true
+          - name: headline
+            label: "左侧大字（可换行）"
+            type: text
+            description: "支持换行；用 **文字** 可将文字加粗显示。"
+            required: true
+          - name: body
+            label: "左侧说明"
+            type: text
+            description: "支持换行；用 **文字** 可将文字加粗显示。"
+            required: true
+          - name: controls
+            label: "四条控制机制"
+            type: object
+            list:
+              min: 4
+              max: 4
+              collapsible: true
+              summary: "{index}. {title}"
+            required: true
+            fields:
+              - name: title
+                label: "机制名称"
+                type: string
+                required: true
+              - name: detail
+                label: "说明"
+                type: text
+                required: true
+
+      - name: boundary
+        label: "06 适用边界"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "栏目标签"
+            type: string
+            required: true
+          - name: title
+            label: "标题"
+            type: string
+            required: true
+          - name: lead
+            label: "导语"
+            type: text
+            required: true
+          - name: keepTitle
+            label: "左栏标题"
+            type: string
+            required: true
+          - name: keep
+            label: "系统负责的三项"
+            type: object
+            list:
+              min: 3
+              max: 3
+              collapsible: true
+              summary: "{index}. {title}"
+            required: true
+            fields:
+              - name: title
+                label: "项目"
+                type: string
+                required: true
+              - name: detail
+                label: "说明"
+                type: text
+                required: true
+          - name: stopTitle
+            label: "右栏标题"
+            type: string
+            required: true
+          - name: stop
+            label: "交回律师的三项"
+            type: object
+            list:
+              min: 3
+              max: 3
+              collapsible: true
+              summary: "{index}. {title}"
+            required: true
+            fields:
+              - name: title
+                label: "项目"
+                type: string
+                required: true
+              - name: detail
+                label: "说明"
+                type: text
+                required: true
+          - name: verdict
+            label: "底部深紫结论条"
+            type: text
+            required: true
+          - name: scope
+            label: "适用范围脚注"
+            type: text
+            required: true
+
+      - name: pricing
+        label: "07 三档报价"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "栏目标签"
+            type: string
+            required: true
+          - name: title
+            label: "标题"
+            type: string
+            required: true
+          - name: noteAnnual
+            label: "年度费说明"
+            type: string
+            required: true
+          - name: noteTax
+            label: "税费说明"
+            type: string
+            required: true
+          - name: tiers
+            label: "三档方案（固定三档）"
+            type: object
+            list:
+              min: 3
+              max: 3
+              collapsible: true
+              summary: "{number}. {name} · {price}{unit}"
+            required: true
+            fields:
+              - name: number
+                label: "编号"
+                type: string
+                required: true
+              - name: name
+                label: "方案名称"
+                type: string
+                required: true
+              - name: description
+                label: "方案内容"
+                type: text
+                description: "支持换行，每一行在页面中单独显示。"
+                required: true
+              - name: price
+                label: "价格数字"
+                type: string
+                description: "只填数字，例如 9.8；单位在下一栏填写。"
+                required: true
+              - name: unit
+                label: "价格单位"
+                type: string
+                required: true
+              - name: recommended
+                label: "设为推荐"
+                type: boolean
+          - name: restriction
+            label: "授权限制"
+            type: text
+            required: true
+          - name: quoteDate
+            label: "报价日期"
+            type: string
+            required: true
+          - name: validity
+            label: "有效期"
+            type: string
+            required: true
+          - name: currency
+            label: "币种"
+            type: string
+            required: true
+
+      - name: contact
+        label: "联系方式"
+        type: object
+        fields:
+          - name: label
+            label: "联系人标签"
+            type: string
+            required: true
+          - name: name
+            label: "联系人姓名"
+            type: string
+            required: true
+          - name: methodLabel
+            label: "联系方式标签"
+            type: string
+            required: true
+          - name: method
+            label: "联系方式号码"
+            type: string
+            required: true
+
+      - name: closing
+        label: "08 结尾"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "顶部标签"
+            type: string
+            required: true
+          - name: headline
+            label: "大字收尾（两行）"
+            type: text
+            description: "请保持两行，页面会逐字出现。"
+            required: true
+          - name: subtitle
+            label: "副句"
+            type: text
+            required: true
