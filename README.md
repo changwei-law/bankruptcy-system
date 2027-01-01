@@ -6,6 +6,8 @@
 - `content.json`：页面上的全部主要文案、三档价格与联系方式
 - `.pages.yml`：Pages CMS 编辑表单配置
 - `media/`：脱敏后的实际界面截图
+- `guide/index.html`：独立的 Claude 风格使用说明，公开地址为 <https://changwei-law.github.io/bankruptcy-system/guide/>
+- `guide/assets/`：使用说明中的脱敏真实界面截图
 - `robots.txt` 与页面内 `noindex`：不进入搜索引擎索引
 
 ## 改内容
