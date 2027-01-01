@@ -1,4 +1,4 @@
-# 破产管理系统 · 产品网站
+# 破产全能王Plus · 产品网站
 
 公开地址：<https://changwei-law.github.io/bankruptcy-system/>
 
