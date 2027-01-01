@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>报价明细 · 破产管理系统</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23d97757'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23fffdf8' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/quote.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header" id="top">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="../" aria-label="返回产品首页">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text"><strong>破产管理系统</strong><small>报价明细</small></span>
+    </a>
+    <nav class="toc" aria-label="网站导航">
+      <a href="../">产品首页</a>
+      <a href="../#pricing">三档报价</a>
+      <a href="../guide/">使用说明</a>
+    </nav>
+  </div>
+</header>
+<main class="quote-main" id="main">
+  <div class="wrap">
+    <nav class="quote-breadcrumb" aria-label="当前位置">
+      <a href="../#pricing">← 返回报价方案</a>
+      <span aria-hidden="true">/</span>
+      <span>报价明细</span>
+    </nav>
+
+    <header class="quote-hero">
+      <div>
+        <p class="kicker">报价明细 · 档位 <span id="quoteNo">01</span></p>
+        <h1 id="quoteName">标准私有化授权</h1>
+        <p class="quote-desc" id="quoteDesc">非独家；不交源码</p>
+      </div>
+      <div class="quote-price"><em>一次性授权 · 价格不含税</em><span id="quotePrice">9.8</span><small id="quoteUnit">万元</small></div>
+    </header>
+
+    <nav class="tier-switch" id="tierSwitch" aria-label="切换报价档位">
+      <a href="?tier=01" data-tier="01"><b>01</b> 标准私有化授权</a>
+      <a href="?tier=02" data-tier="02"><b>02</b> 源码可改</a>
+      <a href="?tier=03" data-tier="03"><b>03</b> 排他使用</a>
+    </nav>
+
+    <p class="quote-scope" id="scopeLead">三档同覆盖核心功能，差别在源码交付与排他边界。主链以破产清算为核心，强制清算、个人债务集中清理可复用部分能力。</p>
+
+    <div class="quote-grid">
+      <section aria-labelledby="scopeTitle">
+        <p class="quote-section-label">共同功能范围</p>
+        <h2 id="scopeTitle">这一档，包含什么</h2>
+        <ol class="quote-stages" id="quoteStages"></ol>
+        <ul class="scope-list" id="scopeList"></ul>
+      </section>
+      <aside class="quote-side">
+        <p class="quote-section-label">本档差别</p>
+        <h2>交付与使用边界</h2>
+        <ul class="diff" id="diffList"></ul>
+        <div class="common">
+          <strong>统一授权限制</strong>
+          <p id="restrictionText">一次性授权，仅限交付版本；不得转售、白标、对外提供 SaaS；具体以正式合同为准。</p>
+        </div>
+        <a class="side-link" href="../guide/">看看日常怎么用 <span aria-hidden="true">→</span></a>
+      </aside>
+    </div>
+
+    <div class="quote-actions">
+      <a class="btn btn-dark" href="../#pricing">返回三档报价</a>
+      <a class="text-link" href="../guide/">阅读使用说明 <span aria-hidden="true">→</span></a>
+    </div>
+    <p class="quote-contact"><span>联系人 <b id="contactName">楼军有</b></span><span>电话 <b class="phone" id="contactMethod">18267095817</b></span><span>报价日期 2026年12月24日 · 有效期 30 日 · 不含税</span></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p class="footer-copy">报价明细在站内直接展示，不跳转旧报价单或旧放映页。具体授权范围以正式合同为准。</p>
+    <div class="footer-links">
+      <a href="../#pricing">返回报价方案</a>
+      <a href="../guide/">使用说明</a>
+      <a href="#top">回到页首 ↑</a>
+    </div>
+  </div>
+</footer>
+
+<noscript>
+  <p style="margin:24px;padding:16px;border:1px solid #dcd1be;border-radius:12px">请启用 JavaScript 后查看对应档位的报价明细。</p>
+</noscript>
+
+<script>
+(function(){
+  'use strict';
+  var $=function(sel){return document.querySelector(sel);};
+  var ESC={'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'};
+  function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(ch){return ESC[ch];});}
+  function asArray(v){return Array.isArray(v)?v:[];}
+  function setText(sel,v){var el=$(sel);if(el)el.textContent=String(v==null?'':v);}
+  function setHTML(sel,v){var el=$(sel);if(el)el.innerHTML=String(v==null?'':v);}
+  function render(c,tierNumber){
+    var p=c.pricing||{},tiers=asArray(p.tiers),stages=asArray((c.overview||{}).stages),scope=asArray(p.scope);
+    var tier=tiers.filter(function(t){return t.number===tierNumber;})[0]||tiers[0];
+    if(!tier)return;
+    document.title='报价明细 · '+tier.number+' '+tier.name+' · '+(c.product||'破产管理系统');
+    setText('#quoteNo',tier.number);
+    setText('#quoteName',tier.name);
+    setText('#quoteDesc',String(tier.description||'').replace(/\r?\n/g,' '));
+    setText('#quotePrice',tier.price);
+    setText('#quoteUnit',tier.unit);
+    setText('#scopeLead',p.scopeLead||'');
+    setHTML('#quoteStages',stages.map(function(s,i){return '<li><b>'+String(i+1).padStart(2,'0')+'</b>'+esc(s)+'</li>';}).join(''));
+    setHTML('#scopeList',scope.map(function(g){return '<li><strong>'+esc(g.title)+'</strong><span>'+esc(g.detail)+'</span></li>';}).join(''));
+    setHTML('#diffList',String(tier.detail||'').split(/\r?\n/).map(function(x){return x.trim();}).filter(Boolean).map(function(x){return '<li>'+esc(x)+'</li>';}).join(''));
+    setText('#restrictionText',p.restriction||'');
+    setHTML('#tierSwitch',tiers.map(function(item){return '<a href="?tier='+encodeURIComponent(item.number)+'" data-tier="'+esc(item.number)+'"'+(item.number===tier.number?' aria-current="page"':'')+'><b>'+esc(item.number)+'</b> '+esc(String(item.name||'').split('，')[0])+'</a>';}).join(''));
+    var contact=c.contact||{};
+    setText('#contactName',contact.name||'');
+    setText('#contactMethod',contact.method||'');
+  }
+  fetch('../content.json?ts='+Date.now(),{cache:'no-store'}).then(function(res){
+    if(!res.ok)throw new Error('HTTP '+res.status);
+    return res.json();
+  }).then(function(c){
+    var q=new URLSearchParams(location.search).get('tier');
+    var valid=asArray((c.pricing||{}).tiers).some(function(t){return t.number===q;});
+    var tier=valid?q:((asArray((c.pricing||{}).tiers)[0]||{}).number||'01');
+    render(c,tier);window.__quoteStatus='remote';
+  }).catch(function(err){
+    window.__quoteStatus='fallback';console.warn('content.json 未加载，报价明细保留内置档位。',err);
+  });
+})();
+</script>
+</body>
+</html>

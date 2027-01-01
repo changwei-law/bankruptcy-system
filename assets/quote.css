@@ -1,0 +1,74 @@
+.quote-main{padding:clamp(34px,5vw,58px) 0 clamp(60px,7vw,92px)}
+.quote-breadcrumb{display:flex;align-items:center;gap:11px;font-size:12px;line-height:1.6;color:var(--muted);margin-bottom:22px}
+.quote-breadcrumb a{color:var(--clay-dark);text-decoration:none;border-bottom:1px solid rgba(169,78,48,.32);padding:2px 0}
+.quote-breadcrumb span[aria-hidden="true"]{color:var(--line)}
+.quote-hero{
+  position:relative;overflow:hidden;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;
+  padding:clamp(30px,4vw,45px);border-radius:26px;color:var(--white);
+  background:radial-gradient(65% 150% at 100% 0%,rgba(217,119,87,.32),transparent 64%),#29241e;
+  box-shadow:0 28px 70px rgba(45,31,20,.17);
+}
+.quote-hero::after{content:"";position:absolute;right:-90px;bottom:-145px;width:330px;height:330px;border:1px solid rgba(255,253,248,.11);border-radius:50%;pointer-events:none}
+.quote-hero > *{position:relative;z-index:1}
+.quote-hero .kicker{color:#e9a388;margin-bottom:12px}
+.quote-hero .kicker span{font-family:var(--serif);font-size:17px;letter-spacing:.02em;color:#f0c1aa;margin-left:4px}
+.quote-hero h1{font-family:var(--serif);font-size:clamp(38px,5vw,64px);line-height:1.25;font-weight:600;letter-spacing:-.025em;color:#fff}
+.quote-desc{font-size:16px;line-height:1.8;color:rgba(255,253,248,.7);margin-top:12px}
+.quote-price{flex:none;text-align:right;line-height:1}
+.quote-price em{display:block;font-style:normal;font-size:12px;line-height:1.6;letter-spacing:.09em;color:rgba(255,253,248,.58);margin-bottom:10px;white-space:nowrap}
+.quote-price span{font-family:var(--serif);font-size:clamp(76px,9vw,116px);font-weight:500;letter-spacing:-.04em;line-height:.86}
+.quote-price small{font-family:var(--sans);font-size:23px;line-height:1;color:rgba(255,253,248,.74);margin-left:6px;letter-spacing:.03em}
+.tier-switch{display:flex;flex-wrap:wrap;gap:9px;margin-top:19px}
+.tier-switch a{display:inline-flex;align-items:center;gap:8px;padding:8px 15px;border:1px solid var(--line);border-radius:var(--r-pill);text-decoration:none;font-size:13px;line-height:1.5;color:var(--muted);background:rgba(255,253,248,.28);transition:border-color .2s,color .2s,background .2s}
+.tier-switch a b{font-weight:600;color:var(--clay-dark)}
+.tier-switch a:hover{border-color:rgba(169,78,48,.42);color:var(--ink)}
+.tier-switch a[aria-current="page"]{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.tier-switch a[aria-current="page"] b{color:#f2c2ad}
+.quote-scope{margin-top:20px;padding:16px 19px;border:1px solid var(--line);border-left:3px solid var(--clay);border-radius:0 var(--r-small) var(--r-small) 0;background:rgba(251,248,241,.58);font-size:15.5px;line-height:1.8;color:var(--ink-soft)}
+.quote-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr);gap:clamp(32px,5vw,72px);margin-top:40px;align-items:start}
+.quote-section-label{font-size:12px;line-height:1.5;letter-spacing:.17em;color:var(--clay-dark);font-weight:600;margin-bottom:8px}
+.quote-grid h2{font-size:clamp(30px,3.4vw,42px);line-height:1.3;font-weight:600;margin-bottom:21px}
+.quote-stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0 0 23px}
+.quote-stages li{min-height:57px;padding:8px 9px 7px;border:1px solid var(--line);border-radius:8px;background:rgba(255,253,248,.55);font-size:12.5px;line-height:1.4;color:rgba(37,33,27,.84)}
+.quote-stages b{display:block;font-family:var(--mono);font-size:9px;line-height:1;letter-spacing:.05em;color:var(--clay-dark);margin-bottom:4px;font-weight:500}
+.scope-list{display:grid;gap:0}
+.scope-list li{display:grid;grid-template-columns:160px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.scope-list strong{font-size:15px;font-weight:650;line-height:1.7;color:var(--ink)}
+.scope-list span{font-size:14px;line-height:1.82;color:var(--muted)}
+.quote-side{background:rgba(251,248,241,.6);border:1px solid var(--line);border-radius:var(--r-card);padding:27px 26px 24px}
+.quote-side h2{font-size:28px;margin-bottom:19px}
+.diff{display:grid;gap:13px}
+.diff li{position:relative;padding-left:18px;font-size:15.5px;line-height:1.8;color:var(--ink)}
+.diff li::before{content:"";position:absolute;left:0;top:.76em;width:7px;height:7px;border-radius:50%;background:var(--clay-dark)}
+.common{margin-top:19px;padding-top:17px;border-top:1px solid var(--line)}
+.common strong{display:block;font-size:12px;line-height:1.5;letter-spacing:.08em;color:var(--muted);font-weight:600;margin-bottom:6px}
+.common p{font-size:12.5px;line-height:1.8;color:var(--muted)}
+.side-link{display:inline-flex;align-items:center;gap:7px;margin-top:22px;color:var(--clay-dark);font-size:13px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(169,78,48,.34);padding:2px 0}
+.quote-actions{display:flex;align-items:center;flex-wrap:wrap;gap:17px 24px;margin-top:39px;padding-top:23px;border-top:1px solid var(--line)}
+.quote-actions .text-link{font-size:14px}
+.quote-contact{margin-top:26px;padding-top:17px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;font-size:12.5px;line-height:1.7;color:var(--muted)}
+.quote-contact b{font-size:16px;font-weight:600;color:var(--ink)}
+.quote-contact .phone{font-family:var(--serif);font-size:17px;font-weight:600}
+@media (max-width:900px){
+  .quote-hero{display:block}
+  .quote-price{text-align:left;margin-top:23px}
+  .quote-grid{grid-template-columns:1fr;gap:30px}
+  .quote-side{max-width:680px}
+}
+@media (max-width:760px){
+  .quote-hero{border-radius:20px;padding:26px 22px 27px}
+  .quote-hero h1{font-size:37px}
+  .quote-desc{font-size:14px}
+  .quote-price span{font-size:74px}
+  .quote-price small{font-size:19px}
+  .tier-switch{gap:7px}
+  .tier-switch a{padding:7px 12px;font-size:12px}
+  .quote-scope{font-size:14px;padding:13px 14px}
+  .quote-grid{margin-top:31px}
+  .quote-grid h2{font-size:29px}
+  .quote-stages{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .scope-list li{grid-template-columns:1fr;gap:4px;padding:12px 0}
+  .quote-side{padding:23px 20px 21px}
+  .quote-actions{gap:15px 20px}
+  .quote-actions .btn{width:100%}
+}

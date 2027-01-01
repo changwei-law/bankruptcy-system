@@ -254,11 +254,11 @@ content:
             type: text
             required: true
           - name: shots
-            label: "两张界面截图的说明（图片固定，改说明即可）"
+            label: "四张界面截图的说明（图片固定，改说明即可）"
             type: object
             list:
-              min: 2
-              max: 2
+              min: 4
+              max: 4
               collapsible: true
               summary: "{index}. {label}"
             required: true
