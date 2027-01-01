@@ -365,6 +365,28 @@ content:
             label: "税费说明"
             type: string
             required: true
+          - name: scopeLead
+            label: "报价明细提示"
+            type: text
+            required: true
+          - name: scope
+            label: "三档共同的功能范围（固定三项）"
+            type: object
+            list:
+              min: 3
+              max: 3
+              collapsible: true
+              summary: "{index}. {title}"
+            required: true
+            fields:
+              - name: title
+                label: "功能组"
+                type: string
+                required: true
+              - name: detail
+                label: "说明"
+                type: text
+                required: true
           - name: tiers
             label: "三档方案（固定三档）"
             type: object
@@ -387,6 +409,11 @@ content:
                 label: "方案内容"
                 type: text
                 description: "支持换行，每一行在页面中单独显示。"
+                required: true
+              - name: detail
+                label: "报价明细里的本档条款"
+                type: text
+                description: "每行一条；点击档位进入报价明细后显示。"
                 required: true
               - name: price
                 label: "价格数字"
